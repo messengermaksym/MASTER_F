@@ -6,11 +6,10 @@
 ---
 
 # Автор та Керівник
-ПІБ: Maksym Masendych (Масендич Максим Йосипович)  
-Контакти: +380993652643, maksmasenditch@gmail.com  
-Освіта: ЛНУ ім. Івана Франка, спеціальність 122 Комп'ютерні Науки (Магістр, 2025)  
+ПІБ: Масендич Максим  
+Група: ФЕІм-23  
 Керівник: доц. Русиняк М. О.  
-Дата виконання: 2025-11-15
+Дата виконання: 01.12.2025
 
 ---
 
@@ -58,7 +57,7 @@
 
 ## 2. Клонування репозиторію
 ```bash
-git clone [https://codefinity.com/ua/courses/v2/7533d91f-0a23-44a3-afc7-c84d5072e189/5aa6942a-dab9-4c0a-a3c4-4e21b6f8fd1b/99b827be-ec36-4158-b1bf-19778f20eee7](https://codefinity.com/ua/courses/v2/7533d91f-0a23-44a3-afc7-c84d5072e189/5aa6942a-dab9-4c0a-a3c4-4e21b6f8fd1b/99b827be-ec36-4158-b1bf-19778f20eee7)
+git clone https://github.com/messengermaksym/MASTER_F.git
 cd MASTER_F
 ```
 
@@ -76,6 +75,10 @@ mkdir -p data/images data/groundTruth hed output_edges
 2. Розміщення вхідних зображень: Додайте тестові зображення у форматі .jpg або .png до папки data/images/.
 3. Розміщення Ground Truth: Додайте відповідні еталонні контури у форматі .mat (BSDS500) до папки data/groundTruth/.
 4. Розміщення моделі HED: Переконайтеся, що файли deploy.prototxt та hed_pretrained_bsds.caffemodel знаходяться у папці hed/.
+
+ВАЖЛИВО: Через обмеження розміру архіву (50 МБ) файл моделі hed_pretrained_bsds.caffemodel (≈55 МБ) був виключений з ZIP-архіву. 
+Вам необхідно завантажити його з репозиторію і розмістити у папці hed/. Посилання для завантаження:
+https://github.com/messengermaksym/MASTER_F/blob/main/hed/hed_pretrained_bsds.caffemodel
 
 ## 5. Запуск аналізу
 Запустіть головний скрипт:
